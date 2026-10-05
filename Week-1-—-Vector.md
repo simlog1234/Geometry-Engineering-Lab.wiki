@@ -7,6 +7,7 @@
 
 📚 Study
 개념 학습
+- 방향(Direction)과 크기(magnitude)가 있어야 벡터(Vector)
 
 참고 자료 확인
 
