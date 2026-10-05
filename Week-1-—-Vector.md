@@ -1,0 +1,30 @@
+🎯 Goal
+이번 주에 이해해야 할 것:
+
+[ Vector ]
+
+[ ]
+
+[ ]
+
+📚 Study
+개념 학습
+
+참고 자료 확인
+
+예제 확인
+
+💻 Code
+C# 구현
+
+테스트
+
+결과 확인
+
+🔗 CAD Connection
+이 개념은 CAD에서 어디에 사용되는가?
+
+💡 What I Learned
+- https://ko.khanacademy.org/math/linear-algebra/vectors-and-spaces/vectors/v/real-coordinate-spaces
+❓ Questions
+📝 One Line Summary
