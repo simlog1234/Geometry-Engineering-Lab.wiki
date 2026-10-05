@@ -1,11 +1,9 @@
 🎯 Goal
 이번 주에 이해해야 할 것:
 
-[ Vector ]
-
-[ ]
-
-[ ]
+- Vector란 무엇인가?
+- Vector 연산 방법
+- Vector를 프로그램에서 표현면?
 
 📚 Study
 개념 학습
